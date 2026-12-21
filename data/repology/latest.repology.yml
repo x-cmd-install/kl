@@ -52,7 +52,7 @@
     - kl-debugsource
   visiblename: kl
   version: 0.9.1
-  origversion: 0.9.1-1.4
+  origversion: 0.9.1-1.5
   status: newest
   summary: An interactive Kubernetes log viewer for your terminal
   licenses:
