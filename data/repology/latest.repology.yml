@@ -1,3 +1,27 @@
+- repo: vaur
+  srcname: kl
+  binname: kl
+  visiblename: kl
+  version: 0.0.2
+  origversion: 0.0.2-1
+  status: outdated
+  summary: A lightweight, zero-dependency global keystroke monitoring and echoing tool written in pure C
+  maintainers:
+    - verdant@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: kl-bin
+  binname: kl-bin
+  visiblename: kl-bin
+  version: 0.9.1
+  origversion: 0.9.1-1
+  status: newest
+  summary: An interactive Kubernetes log viewer for your terminal.
+  maintainers:
+    - robinovitch61@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: kl
   binname: kl
